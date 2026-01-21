@@ -1,0 +1,38 @@
+# DistroZone Web - .htaccess Configuration
+
+# Enable Rewrite Engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /DistroZoneWeb/
+    
+    # Redirect to index.php if accessing root
+    # RewriteCond %{REQUEST_FILENAME} !-f
+    # RewriteCond %{REQUEST_FILENAME} !-d
+    # RewriteRule ^(.*)$ index.php [L]
+</IfModule>
+
+# Prevent directory browsing
+Options -Indexes
+
+# Set default charset
+AddDefaultCharset UTF-8
+
+# Protect sensitive files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Protect config files
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sql|json)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Set PHP settings (optional)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 10M
+    php_value post_max_size 10M
+    php_value max_execution_time 300
+    php_value date.timezone "Asia/Jakarta"
+</IfModule>

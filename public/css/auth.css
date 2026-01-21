@@ -1,0 +1,175 @@
+/* ================================================
+   TAMBAHKAN CSS INI KE FILE auth.css YANG SUDAH ADA
+   (Scroll ke bawah file auth.css lalu paste di akhir)
+   ================================================ */
+
+/* === REGISTER PAGE SPECIFIC === */
+.auth-single-header {
+    margin-bottom: 30px;
+}
+
+.auth-single-header h2 {
+    font-family: var(--font-display);
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.auth-single-header .auth-subtitle {
+    font-size: 14px;
+    color: var(--color-gray-medium);
+}
+
+/* === FORM HELPERS === */
+.form-helper {
+    display: block;
+    font-size: 11px;
+    color: var(--color-gray-medium);
+    margin-top: 5px;
+    font-style: italic;
+}
+
+/* === PASSWORD INPUT WITH TOGGLE === */
+.password-input-wrapper {
+    position: relative;
+}
+
+.password-input-wrapper input {
+    padding-right: 45px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-gray-medium);
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.toggle-password:hover {
+    color: var(--color-black);
+}
+
+.toggle-password svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* === CHECKBOX === */
+.form-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form-checkbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.form-checkbox label {
+    font-size: 13px;
+    color: var(--color-text);
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.terms-link {
+    color: var(--color-black);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-black);
+}
+
+.terms-link:hover {
+    opacity: 0.7;
+}
+
+/* === AUTH LINK === */
+.auth-link {
+    color: var(--color-black);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-black);
+}
+
+.auth-link:hover {
+    opacity: 0.7;
+}
+
+/* === DIVIDER === */
+.auth-divider {
+    position: relative;
+    text-align: center;
+    margin: 30px 0 20px;
+}
+
+.auth-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: var(--color-gray-light);
+}
+
+.auth-divider span {
+    position: relative;
+    background: var(--color-white);
+    padding: 0 15px;
+    font-size: 12px;
+    color: var(--color-gray-medium);
+    letter-spacing: 1px;
+}
+
+/* === BACK TO HOME LINK === */
+.auth-back-home {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    color: var(--color-gray-medium);
+    text-decoration: none;
+    margin-top: 15px;
+    transition: var(--transition);
+}
+
+.auth-back-home:hover {
+    color: var(--color-black);
+}
+
+/* === FORM VALIDATION STATES === */
+.form-group input:invalid:not(:placeholder-shown) {
+    border-color: #e74c3c;
+}
+
+.form-group input:valid:not(:placeholder-shown) {
+    border-color: #27ae60;
+}
+
+/* === RESPONSIVE ADJUSTMENTS === */
+@media (max-width: 480px) {
+    .auth-single-header h2 {
+        font-size: 28px;
+    }
+    
+    .form-checkbox {
+        font-size: 12px;
+    }
+    
+    .form-helper {
+        font-size: 10px;
+    }
+}
